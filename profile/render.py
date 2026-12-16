@@ -21,57 +21,51 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 CONFIG = {
     "username": os.environ.get("GITHUB_REPOSITORY_OWNER") or "cabrelngamaleu",
     "name": "Cabrel Ngamaleu Kakanou",
-    "roles": ["Infrastructure & Cybersecurity Engineer", "Full-Stack Developer",
-              "IT Auditor · CISA · CISSP", "DevSecOps Builder"],
-    "location": "Yaoundé, Cameroon",
+    "roles": ["Senior Full-Stack Developer", "Backend · DevOps & DevSecOps",
+              "Data Governance Consultant", "IT Auditor · CISA · CISSP"],
+    "location": "Yaoundé, Cameroon · remote",
     "college": "UPAC · Computer Engineering · 2017",
-    "learning": "Learning Kubernetes, DevSecOps & AI automation",
+    "learning": "Learning Microsoft Fabric (DP-600) & Power BI (PL-300)",
     "status": "open to missions",
-    "orbit": ["python", "javascript", "docker", "kubernetes", "laravel", "nextdotjs", "githubactions", "linux"],
+    "orbit": ["openjdk", "python", "typescript", "docker", "kubernetes", "spring", "githubactions", "linux"],
     "rings": [
-        ("// languages & frontend", "FF8A3D", ["python", "javascript", "typescript", "openjdk", "php", "dart",
-                                              "flutter", "html5", "css", "react", "nextdotjs", "tailwindcss"]),
-        ("// backend & data", "FFD45C", ["laravel", "spring", "nodedotjs", "fastapi", "mysql", "postgresql",
-                                         "mongodb", "redis", "sqlite", "nginx", "git", "github"]),
+        ("// languages & frontend", "FF8A3D", ["openjdk", "python", "typescript", "javascript", "php", "dart",
+                                              "react", "angular", "nextdotjs", "flutter", "tailwindcss", "html5"]),
+        ("// backend, data & ai", "FFD45C", ["spring", "nodedotjs", "fastapi", "laravel", "postgresql", "mysql",
+                                             "mongodb", "redis", "langchain", "nginx", "git", "github"]),
         ("// infrastructure & devsecops", "8FD694", ["docker", "kubernetes", "githubactions", "jenkins", "terraform",
-                                                      "ansible", "linux", "vmware", "cisco", "fortinet", "grafana", "wireshark"]),
+                                                      "ansible", "linux", "vmware", "keycloak", "fortinet", "grafana", "prometheus"]),
     ],
     "about": [
         ("Hey! Who are you and what do you do?",
-         "I’m Cabrel, an IT engineer from Yaoundé who builds and secures infrastructure, from VSAT links to cloud pipelines."),
+         "I’m Cabrel, a senior full-stack developer from Yaoundé. I build robust, secure platforms driven by data."),
         ("Nice. What’s your stack?",
-         "Docker, GitHub Actions, Jenkins, VMware and Cisco/Fortinet on the infra side; Laravel, Next.js, Flutter and Spring Boot for apps."),
+         "Java/Spring Boot, Node.js and Python/FastAPI on the backend; React, Angular and Next.js on the front; Docker, Kubernetes and GitHub Actions to ship."),
         ("Any credentials to back that up?",
          "CISA, CISSP, ISO 27001 Lead Implementer and PMO Professional, on top of an engineering degree (top of my class, UPAC 2017)."),
         ("What are you working on right now?",
-         "Cabrel Digital Solutions: ERP, AI automation, BI and cybersecurity for clients in Yaoundé and Douala, plus a DevOps portfolio here on GitHub."),
+         "Data governance for Activa Group with NTI Advisory, and backend & DevSecOps work at Amara Tech. More on cabrel-ngamaleu.tech."),
     ],
-    # name, description, language, language colour, tech slugs  (repo URL = github.com/<user>/<name>)
+    # repo, display title, description, language, language colour, tech slugs  (repo URL = github.com/<user>/<repo>)
     "projects": [
-        ("sirh-secure-platform", "Secure HR information system with role-based access, audit trails and a hardened CI/CD pipeline.",
-         "PHP", "4F5D95", ["laravel", "docker", "githubactions"]),
-        ("fintech-payment-gateway", "Payment gateway with idempotent transactions, fraud checks and observability from day one.",
-         "Java", "B07219", ["spring", "postgresql", "docker"]),
-        ("erp-integration-monitoring", "Monitoring and sync layer between ERP sites and BI dashboards, with alerts on failed jobs.",
-         "Python", "3572A5", ["grafana", "docker", "linux"]),
-        ("devops-audit-framework", "Reusable framework to audit, structure and secure CI/CD pipelines across teams.",
-         "Python", "3572A5", ["githubactions", "jenkins", "terraform"]),
+        ("agent-guard", "Agent Guard", "Control gateway for AI agents: rules decide, a human approves sensitive actions, every decision leaves a verifiable trail.",
+         "Python", "3572A5", ["fastapi", "nextdotjs", "keycloak"]),
+        ("TransAfrikMob", "CrossPay Africa", "Cross-border payments for Africa: mobile app, API, KYC and Orange Money / MTN MoMo adapters.",
+         "TypeScript", "3178C6", ["nodedotjs", "react"]),
+        ("kyc-document-upload-system", "KYC Document Upload", "Secure KYC document handling: direct S3 upload through pre-signed URLs, JWT, CSRF and XSS protection.",
+         "Java", "B07219", ["spring", "angular", "docker"]),
+        ("quizbattle-frontend", "QuizBattle", "Multiplayer trivia game with join-by-code sessions and live leaderboards, deployed on Vercel.",
+         "TypeScript", "3178C6", ["nextdotjs", "tailwindcss", "laravel"]),
     ],
-    # EDIT: handles and solved counts. sample=True shows a small "sample" tag on the card until you set it to False.
-    "platforms": [
-        ("LeetCode", "leetcode", "cabrelngamaleu", 120, 500, True, "https://leetcode.com/u/cabrelngamaleu/"),
-        ("CodeChef", "codechef", "cabrelngamaleu", 60, 300, True, "https://www.codechef.com/users/cabrelngamaleu"),
-        ("GeeksforGeeks", "geeksforgeeks", "cabrelngamaleu", 90, 400, True, "https://www.geeksforgeeks.org/user/cabrelngamaleu/"),
-        ("HackerRank", "hackerrank", "cabrelngamaleu", 75, 300, True, "https://www.hackerrank.com/profile/cabrelngamaleu"),
-    ],
+    # handles and solved counts; leave empty to hide the Competitive Programming card
+    # ("LeetCode", "leetcode", "<handle>", <solved>, <target>, False, "https://leetcode.com/u/<handle>/"),
+    "platforms": [],
     "links": [  # label, kind, url
         ("Email", "email", "mailto:ncabrel@yahoo.fr"),
-        ("LinkedIn", "linkedin", "https://lnkd.in/cabrel-ngamaleu-kakanou-26b56a7a"),
-        ("Portfolio", "vercel", "https://cabrelngamaleu-portfolio.vercel.app/"),
-        ("LeetCode", "leetcode", "https://leetcode.com/u/cabrelngamaleu/"),
-        ("CodeChef", "codechef", "https://www.codechef.com/users/cabrelngamaleu"),
-        ("GeeksforGeeks", "geeksforgeeks", "https://www.geeksforgeeks.org/user/cabrelngamaleu/"),
-        ("HackerRank", "hackerrank", "https://www.hackerrank.com/profile/cabrelngamaleu"),
+        ("LinkedIn", "linkedin", "https://cm.linkedin.com/in/cabrel-ngamaleu-kakanou-26b56a7a"),
+        ("Website", "web", "https://cabrel-ngamaleu.tech/"),
+        ("Book a call", "call", "https://cal.com/cabrel-ngamaleu/30min"),
+        ("WhatsApp", "whatsapp", "https://wa.me/237695669921"),
     ],
     "footer": "Thanks for stopping by — let’s build something that scales.",
 }
@@ -1270,15 +1264,15 @@ def card_competitive():
 
 # ----------------------------------------------------------------------------- 11 projects
 def card_project(i):
-    name, desc, lang, lcol, tech = CONFIG["projects"][i]
+    name, title, desc, lang, lcol, tech = CONFIG["projects"][i]
     col = [TANG, BUTTER, SAGE, BLUSH][i % 4]
     H = 226
-    c = Card(f"project{i + 1}", HW, H, f"Project {name}", frame=False, bg=col)
+    c = Card(f"project{i + 1}", HW, H, f"Project {title}", frame=False, bg=col)
     c.d(f'<clipPath id="pc"><rect width="{HW}" height="{H}" rx="18"/></clipPath>')
     c.add(f'<g clip-path="url(#pc)"><rect class="shn3" x="-140" y="-20" width="80" height="280" fill="#fff" opacity=".3" transform="skewX(-20)" style="animation-delay:{i * .9}s"/></g>')
     c.add(f'<g transform="translate(28 30) scale(1.2)" fill="none" stroke="{DARK}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">'
           + "".join(f'<path d="{p}"/>' for p in STROKE_ICONS["book"]) + "</g>")
-    c.add(c.text(60, 46, name, "b8", 26, DARK))
+    c.add(c.text(60, 46, title, "b8", 26, DARK))
     c.add(f'<rect x="{HW - 28 - 64}" y="26" width="64" height="26" rx="13" fill="none" stroke="{DARK}" stroke-opacity=".55" stroke-width="1.5"/>'
           + c.text(HW - 28 - 32, 44, "Public", "m4", 13, DARK, "middle"))
     for j, ln in enumerate(wrap("b5", desc, 17, HW - 64)[:2]):
@@ -1309,6 +1303,12 @@ def card_button(i):
     if kind == "email":
         c.add(f'<g transform="translate(100 31)" fill="none" stroke="{BLUSH}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">'
               '<rect x="-14" y="-10" width="28" height="20" rx="3.5"/><path d="M-13,-8L0,3L13,-8"/></g>')
+    elif kind == "web":
+        c.add(f'<g transform="translate(100 31)" fill="none" stroke="{SAGE}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">'
+              '<circle r="13"/><ellipse rx="5.5" ry="13"/><path d="M-13,0H13M-11,-6.5H11M-11,6.5H11"/></g>')
+    elif kind == "call":
+        c.add(f'<g transform="translate(100 31)" fill="none" stroke="{BUTTER}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">'
+              '<rect x="-13" y="-11" width="26" height="23" rx="3.5"/><path d="M-13,-4H13M-6,-14V-8M6,-14V-8"/><path d="M-5,4L-1,7.5L6,1"/></g>')
     else:
         c.add(icon(kind, 100, 31, 28, TEXT if kind in ("vercel", "codechef") else fit_brand(ICONS[kind]["hex"])))
     size = min(19, 176 / c.tw("b7", label, 19) * 19)
@@ -1354,13 +1354,15 @@ def readme(names):
          f'<p align="center">{img("stats", "49%", "GitHub stats")} {img("langs", "49%", "Most used languages")}</p>',
          f'<p align="center">{img("streak", "100%", "Contribution streak")}</p>', f'<p align="center">{img("tetris", "100%", "Contribution Tetris")}</p>',
          f'<p align="center">{img("activity", "100%", "Contribution activity")}</p>', f'<p align="center">{img("trophies", "100%", "Trophy cabinet")}</p>',
-         f'<p align="center">{img("achievements", "100%", "GitHub achievements")}</p>',
-         f'<p align="center">{img("competitive", "100%", "Competitive programming")}</p>']
+         f'<p align="center">{img("achievements", "100%", "GitHub achievements")}</p>']
+    if CONFIG["platforms"]:
+        L.append(f'<p align="center">{img("competitive", "100%", "Competitive programming")}</p>')
     pr = []
     for i, p in enumerate(CONFIG["projects"]):
-        pr.append(f'<a href="https://github.com/{u}/{p[0]}">{img(f"project-{i + 1}", "49%", p[0])}</a>')
+        pr.append(f'<a href="https://github.com/{u}/{p[0]}">{img(f"project-{i + 1}", "49%", p[1])}</a>')
     L.append(f'<p align="center">{pr[0]} {pr[1]}<br/>{pr[2]} {pr[3]}</p>')
-    bt = " ".join(f'<a href="{esc(l[2])}">{img(f"btn-{i + 1}", "13.4%", l[0])}</a>' for i, l in enumerate(CONFIG["links"]))
+    bw = f"{min(19.0, 94 / len(CONFIG['links'])):.1f}%"
+    bt = " ".join(f'<a href="{esc(l[2])}">{img(f"btn-{i + 1}", bw, l[0])}</a>' for i, l in enumerate(CONFIG["links"]))
     L.append(f'<p align="center">{bt}</p>')
     L.append(f'<p align="center">{img("footer", "100%", CONFIG["footer"])}</p>')
     L += ["", "</div>", ""]
@@ -1376,11 +1378,16 @@ def main():
     ach, achs = scrape_achievements()
     cards = [("header", card_header(D, img, b64, asample)), ("about", card_about(D, b64)), ("tech", card_tech()),
              ("stats", card_stats(D)), ("langs", card_langs(D)), ("streak", card_streak(D)), ("tetris", card_tetris(D)),
-             ("activity", card_activity(D)), ("trophies", card_trophies(D)), ("achievements", card_achievements(ach, achs)),
-             ("competitive", card_competitive())]
+             ("activity", card_activity(D)), ("trophies", card_trophies(D)), ("achievements", card_achievements(ach, achs))]
+    if CONFIG["platforms"]:
+        cards.append(("competitive", card_competitive()))
     cards += [(f"project-{i + 1}", card_project(i)) for i in range(len(CONFIG["projects"]))]
     cards += [(f"btn-{i + 1}", card_button(i)) for i in range(len(CONFIG["links"]))]
     cards.append(("footer", card_footer()))
+    keep = {f"{n}.svg" for n, _ in cards}
+    for f in OUT.glob("*.svg"):
+        if f.name not in keep:
+            f.unlink()
     for name, card in cards:
         svg = card.render()
         ET.fromstring(svg)  # well-formedness check (every & escaped)
